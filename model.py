@@ -83,7 +83,13 @@ class Particle:
 # Task (9/12): In the Particle class, add a method bounding_box(self)
 
 
+    def bounding_box(self):
+        Vector1=Vec(-self.radius,self.radius)
+        Vector2=Vec(self.radius, -self.radius)
+        vector_1=Vec.__add__(self.position, Vector1)
+        vector_2=Vec.__add__(self.position, Vector2)
 
+        return (vector_1, vector_2)
 
 
 
