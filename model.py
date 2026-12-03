@@ -84,8 +84,9 @@ class Particle:
 
 
     def bounding_box(self):
-        Vector1=Vec(-self.radius,self.radius)
-        Vector2=Vec(self.radius, -self.radius)
+        radius=self.radius
+        Vector1=Vec(-(radius),radius)
+        Vector2=Vec(radius, -(radius))
         vector_1=Vec.__add__(self.position, Vector1)
         vector_2=Vec.__add__(self.position, Vector2)
 
